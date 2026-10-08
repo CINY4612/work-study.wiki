@@ -1,4 +1,4 @@
-# spring · 3개
+# spring · 4개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-08 | [톰캣 스레드를 늘려도 DB 커넥션 풀이 병목이면 소용없다](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-08-thread-pool-vs-connection-pool.md) | `#hikaricp` `#tomcat` `#transactional` `#connection-pool` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/thread-pool-vs-connection-pool) |
 | 2026-10-01 | [예외를 던져도 커밋되게 하는 noRollbackFor](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-01-transactional-no-rollback-for.md) | `#transactional` `#rollback` `#noRollbackFor` `#spring-tx` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/transactional-no-rollback) |
 | 2026-10-01 | [트랜잭션이 커밋된 뒤에만 외부 알림을 보내는 법](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-01-after-commit-notification.md) | `#transaction` `#TransactionSynchronization` `#afterCommit` `#side-effect` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/after-commit-notification) |
 
