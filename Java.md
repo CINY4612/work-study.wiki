@@ -1,1 +1,18 @@
-test
+# java · 4개
+
+[← 목차](Home)
+
+## 2026-10
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-10-06 | [규칙 레지스트리로 요청 목적지 관리 (주소가 없으면 fail-fast)](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-06-routing-registry-fail-fast.md) | `#routing` `#registry` `#enum` `#fail-fast` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/routing-registry-fail-fast) |
+| 2026-10-02 | [락 획득 순서를 고정해서 데드락을 피하는 법](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-02-lock-ordering-deadlock.md) | `#deadlock` `#ReentrantLock` `#concurrency` `#lock-ordering` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/lock-ordering-deadlock) |
+| 2026-10-01 | [헬스체크의 연속 실패 판정과 상태 변화 감지](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-01-health-check-threshold.md) | `#health-check` `#state` `#threshold` `#monitoring` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/health-check-threshold) |
+
+## 2026-09
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-09-30 | [groupingBy로 카테고리별 집계](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-09-30-stream-grouping.md) | `#stream` `#collector` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/stream-grouping) |
+
