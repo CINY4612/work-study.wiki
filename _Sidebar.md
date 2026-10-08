@@ -1,7 +1,7 @@
 **[노트 목차](Home)**
 
-- [java](java) (4)
-- [javascript](javascript) (1)
-- [node-express](node-express) (4)
-- [spring](spring) (3)
-- [typescript](typescript) (1)
+- [java](Java) (4)
+- [javascript](JavaScript) (1)
+- [node-express](Node‐Express) (4)
+- [spring](Spring) (3)
+- [typescript](Typescript) (1)
