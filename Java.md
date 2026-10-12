@@ -1,4 +1,4 @@
-# java · 5개
+# java · 7개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-12 | [같은 타입 인자 순서 바뀜을 record로 막기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-12-same-type-argument-swap.md) | `#refactoring` `#type-safety` `#record` `#bug` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/same-type-argument-swap) |
+| 2026-10-12 | [우선순위 키로 라우팅하고 없으면 버리기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-12-priority-key-routing.md) | `#routing` `#fallback` `#design` `#optional` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/priority-key-routing) |
 | 2026-10-06 | [규칙 레지스트리로 요청 목적지 관리 (주소가 없으면 fail-fast)](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-06-routing-registry-fail-fast.md) | `#routing` `#registry` `#enum` `#fail-fast` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/routing-registry-fail-fast) |
 | 2026-10-02 | [락 획득 순서를 고정해서 데드락을 피하는 법](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-02-lock-ordering-deadlock.md) | `#deadlock` `#ReentrantLock` `#concurrency` `#lock-ordering` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/lock-ordering-deadlock) |
 | 2026-10-02 | [만료 시각과 주입한 Clock으로 heartbeat 생존 판정](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-02-heartbeat-lease-expiry.md) | `#heartbeat` `#lease` `#ttl` `#clock` `#concurrency` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/heartbeat-lease-expiry) |
