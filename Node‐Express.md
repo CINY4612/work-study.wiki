@@ -1,4 +1,4 @@
-# node-express · 4개
+# node-express · 5개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-13 | [IP 허용 목록은 설정이 없으면 전부 막기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-13-ip-allowlist-fail-closed.md) | `#express` `#security` `#allowlist` `#fail-closed` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/ip-allowlist-fail-closed) |
 | 2026-10-07 | [서명된 sid 쿠키로 req.session이 복원되는 원리](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-07-signed-session-cookie.md) | `#session` `#cookie` `#hmac` `#express-session` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/signed-session-cookie) |
 | 2026-10-07 | [의존 서비스 장애(503)와 업무상 빈 결과(200)의 응답 구분](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-07-dependency-failure-vs-empty-result.md) | `#http-status` `#retry` `#error-handling` `#express` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/dependency-failure-vs-empty-result) |
 | 2026-10-02 | [서버 세션과 JWT의 강제 로그아웃 차이](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-02-session-vs-jwt-force-logout.md) | `#jwt` `#session` `#auth` `#revocation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/session-vs-jwt-force-logout) |
