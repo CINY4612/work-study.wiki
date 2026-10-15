@@ -1,4 +1,4 @@
-# java · 11개
+# java · 12개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-15 | [요청값 기본값은 서비스 한 곳에서만 정하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-default-value-in-one-place.md) | `#default-value` `#null-handling` `#service-layer` `#refactoring` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/default-value-in-one-place) |
 | 2026-10-14 | [소유자별 배정 내역으로 죽은 노드의 카운트 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-14-per-owner-allocation-ledger.md) | `#counter` `#ledger` `#cleanup` `#concurrency` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/per-owner-allocation-ledger) |
 | 2026-10-13 | [외부 코드는 경계에서 내부 코드로 한 번만 변환하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-13-external-code-mapping-at-boundary.md) | `#mapping` `#boundary` `#design` `#fallback` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/external-code-mapping-at-boundary) |
 | 2026-10-13 | [삭제 후 등록 방식의 동시 등록 틈](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-13-delete-then-insert-race.md) | `#concurrency` `#race-condition` `#unique-key` `#idempotent` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/delete-then-insert-race) |
