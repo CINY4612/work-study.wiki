@@ -1,4 +1,4 @@
-# java · 14개
+# java · 15개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-16 | [switch의 break 누락과 fall-through](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-16-switch-case-fall-through.md) | `#switch` `#fall-through` `#java21` `#bug` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/switch-case-fall-through) |
 | 2026-10-15 | [가장 작은 id의 살아있는 노드만 발송하게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-smallest-id-designated-sender.md) | `#leader` `#idempotency` `#distributed` `#notification` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/smallest-id-designated-sender) |
 | 2026-10-15 | [DOWN이 이어질 때 헬스체크 간격을 지수로 늘리기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-health-check-backoff-interval.md) | `#backoff` `#health-check` `#retry` `#clock` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/health-check-backoff-interval) |
 | 2026-10-15 | [요청값 기본값은 서비스 한 곳에서만 정하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-default-value-in-one-place.md) | `#default-value` `#null-handling` `#service-layer` `#refactoring` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/default-value-in-one-place) |
