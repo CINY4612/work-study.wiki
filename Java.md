@@ -1,4 +1,4 @@
-# java · 17개
+# java · 18개
 
 [← 목차](Home)
 
@@ -8,6 +8,7 @@
 |:---:|:---|:---|:---:|
 | 2026-10-19 | [상태 기록은 소유 노드만 지우게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-status-row-owner-writes.md) | `#health-check` `#ownership` `#idempotent` `#distributed` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/status-row-owner-writes) |
 | 2026-10-19 | [재시도 횟수 × 타임아웃을 주기 안에 맞추기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-retry-timeout-budget.md) | `#timeout` `#retry` `#health-check` `#validation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/retry-timeout-budget) |
+| 2026-10-19 | [필요 조건을 모두 갖춘 후보만 남기기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-require-all-capabilities-filter.md) | `#stream` `#containsAll` `#anyMatch` `#filter` `#set` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/require-all-capabilities-filter) |
 | 2026-10-16 | [switch의 break 누락과 fall-through](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-16-switch-case-fall-through.md) | `#switch` `#fall-through` `#java21` `#bug` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/switch-case-fall-through) |
 | 2026-10-15 | [가장 작은 id의 살아있는 노드만 발송하게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-smallest-id-designated-sender.md) | `#leader` `#idempotency` `#distributed` `#notification` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/smallest-id-designated-sender) |
 | 2026-10-15 | [DOWN이 이어질 때 헬스체크 간격을 지수로 늘리기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-15-health-check-backoff-interval.md) | `#backoff` `#health-check` `#retry` `#clock` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/health-check-backoff-interval) |
