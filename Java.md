@@ -1,4 +1,4 @@
-# java · 18개
+# java · 20개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-20 | [장애 시 노드 선정 대신 정문으로 재진입](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-20-reentry-through-front-door.md) | `#design` `#reconnect` `#single-entry` `#simplicity` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reentry-through-front-door) |
+| 2026-10-20 | [빈 인스턴스 풀 배정 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-20-free-instance-pool-allocation.md) | `#allocation` `#pool` `#heartbeat` `#fifo` `#idempotent` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/free-instance-pool-allocation) |
 | 2026-10-19 | [상태 기록은 소유 노드만 지우게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-status-row-owner-writes.md) | `#health-check` `#ownership` `#idempotent` `#distributed` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/status-row-owner-writes) |
 | 2026-10-19 | [재시도 횟수 × 타임아웃을 주기 안에 맞추기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-retry-timeout-budget.md) | `#timeout` `#retry` `#health-check` `#validation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/retry-timeout-budget) |
 | 2026-10-19 | [필요 조건을 모두 갖춘 후보만 남기기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-require-all-capabilities-filter.md) | `#stream` `#containsAll` `#anyMatch` `#filter` `#set` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/require-all-capabilities-filter) |
