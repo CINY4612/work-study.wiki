@@ -1,4 +1,4 @@
-# java · 20개
+# java · 21개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-21 | [배정 고정과 헬스 정보를 쓰는 시점 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-21-sticky-assignment-health-check-timing.md) | `#routing` `#health-check` `#sticky` `#assignment` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/sticky-assignment-health-timing) |
 | 2026-10-20 | [장애 시 노드 선정 대신 정문으로 재진입](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-20-reentry-through-front-door.md) | `#design` `#reconnect` `#single-entry` `#simplicity` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reentry-through-front-door) |
 | 2026-10-20 | [빈 인스턴스 풀 배정 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-20-free-instance-pool-allocation.md) | `#allocation` `#pool` `#heartbeat` `#fifo` `#idempotent` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/free-instance-pool-allocation) |
 | 2026-10-19 | [상태 기록은 소유 노드만 지우게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-19-status-row-owner-writes.md) | `#health-check` `#ownership` `#idempotent` `#distributed` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/status-row-owner-writes) |

@@ -1,6 +1,12 @@
-# javascript · 1개
+# javascript · 2개
 
 [← 목차](Home)
+
+## 2026-10
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-10-21 | [JSON 문자열 컬럼은 읽는 쪽에서 파싱하기](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-10-21-json-string-column-parse.md) | `#json` `#parsing` `#database` `#defensive` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/json-string-column-parse) |
 
 ## 2026-09
 
