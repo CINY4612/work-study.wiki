@@ -1,4 +1,4 @@
-# node-express · 7개
+# node-express · 8개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-21 | [세션 스토어의 콜백은 선택값으로 받기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-21-optional-callback-in-session-store.md) | `#express-session` `#session-store` `#callback` `#TypeError` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/optional-callback-in-session-store) |
 | 2026-10-20 | [응답이 오지 않는 실패는 타임아웃으로 잡기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-20-reply-timeout-for-silent-failure.md) | `#timeout` `#promise` `#error-handling` `#websocket` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/reply-timeout-for-silent-failure) |
 | 2026-10-14 | [multipart 업로드는 폼 필드를 파일보다 앞에 두기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-14-multipart-field-order.md) | `#multipart` `#multer` `#file-upload` `#express` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/multipart-field-order) |
 | 2026-10-13 | [IP 허용 목록은 설정이 없으면 전부 막기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-13-ip-allowlist-fail-closed.md) | `#express` `#security` `#allowlist` `#fail-closed` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/ip-allowlist-fail-closed) |
