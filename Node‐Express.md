@@ -1,4 +1,4 @@
-# node-express · 9개
+# node-express · 10개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-22 | [SockJS /info 사전 요청과 프록시 경로 prefix](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-22-sockjs-info-request-and-proxy-prefix.md) | `#sockjs` `#websocket` `#nginx` `#reverse-proxy` `#proxy_pass` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/sockjs-info-request-and-proxy-prefix) |
 | 2026-10-22 | [express-session의 sid 생성 방식과 genid](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-22-session-id-generation-genid.md) | `#express-session` `#sid` `#crypto` `#genid` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/session-id-generation-genid) |
 | 2026-10-21 | [세션 스토어의 콜백은 선택값으로 받기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-21-optional-callback-in-session-store.md) | `#express-session` `#session-store` `#callback` `#TypeError` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/optional-callback-in-session-store) |
 | 2026-10-20 | [응답이 오지 않는 실패는 타임아웃으로 잡기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-20-reply-timeout-for-silent-failure.md) | `#timeout` `#promise` `#error-handling` `#websocket` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/reply-timeout-for-silent-failure) |
