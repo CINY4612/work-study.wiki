@@ -1,4 +1,4 @@
-# java · 22개
+# java · 23개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-22 | [연속 장애일 때 한 번만 정리하고 복구 시 초기화](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-22-consecutive-down-cleanup-once.md) | `#health-check` `#state` `#counter` `#reset` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/consecutive-down-cleanup-once) |
 | 2026-10-21 | [배정 고정과 헬스 정보를 쓰는 시점 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-21-sticky-assignment-health-check-timing.md) | `#routing` `#health-check` `#sticky` `#assignment` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/sticky-assignment-health-timing) |
 | 2026-10-21 | [헬스 프로브에서 4xx/5xx 응답을 살아있음으로 보는 함정](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-21-probe-http-status-as-alive.md) | `#health-check` `#HttpClient` `#proxy` `#502` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/probe-http-status-as-alive) |
 | 2026-10-20 | [장애 시 노드 선정 대신 정문으로 재진입](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-20-reentry-through-front-door.md) | `#design` `#reconnect` `#single-entry` `#simplicity` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reentry-through-front-door) |
