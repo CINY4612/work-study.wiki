@@ -1,4 +1,4 @@
-# node-express · 12개
+# node-express · 13개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-29 | [로그인 후 배정 서버를 직접 물어 리다이렉트 한 번으로](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-29-login-redirect-single-hop.md) | `#redirect` `#login` `#load-balancing` `#fallback` `#timeout` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/login-redirect-single-hop) |
 | 2026-10-28 | [허용 루트 밖 경로를 막는 경로 검사](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-28-path-root-containment-check.md) | `#path-traversal` `#realpath` `#security` `#node` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/path-root-containment-check) |
 | 2026-10-28 | [임시 파일에 쓰고 rename하는 원자적 저장](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-28-atomic-write-temp-rename.md) | `#fs` `#atomic-write` `#rename` `#node` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/atomic-write-temp-rename) |
 | 2026-10-22 | [SockJS /info 사전 요청과 프록시 경로 prefix](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-10-22-sockjs-info-request-and-proxy-prefix.md) | `#sockjs` `#websocket` `#nginx` `#reverse-proxy` `#proxy_pass` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/sockjs-info-request-and-proxy-prefix) |
