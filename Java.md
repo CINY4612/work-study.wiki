@@ -1,4 +1,4 @@
-# java · 26개
+# java · 27개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-30 | [HTTPS 인증서 신뢰와 호스트명 검증은 별개](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-30-hostname-verifier-allowlist.md) | `#https` `#ssl` `#hostname-verifier` `#san` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/hostname-verifier-allowlist) |
 | 2026-10-30 | [보류된 알림 대상을 남겨 다음 주기에 재시도](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-30-deferred-notify-retry.md) | `#scheduling` `#retry` `#state` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/deferred-notify-retry) |
 | 2026-10-30 | [부가 처리 실패가 본 요청을 깨뜨리지 않게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-30-best-effort-side-effect.md) | `#error-handling` `#side-effect` `#try-catch` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/best-effort-side-effect) |
 | 2026-10-28 | [휴가 중인 작업자를 건너뛰는 라우팅 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-10-28-unavailable-worker-routing.md) | `#routing` `#state-machine` `#draining` `#dedupe-alert` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/unavailable-worker-routing) |

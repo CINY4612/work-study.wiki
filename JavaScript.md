@@ -1,4 +1,4 @@
-# javascript · 2개
+# javascript · 3개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-30 | [sessionStorage와 localStorage 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-10-30-web-storage-session-vs-local.md) | `#sessionStorage` `#localStorage` `#browser` `#web-storage` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/web-storage-session-vs-local) |
 | 2026-10-21 | [JSON 문자열 컬럼은 읽는 쪽에서 파싱하기](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-10-21-json-string-column-parse.md) | `#json` `#parsing` `#database` `#defensive` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/json-string-column-parse) |
 
 ## 2026-09
