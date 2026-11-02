@@ -1,6 +1,12 @@
-# spring · 5개
+# spring · 6개
 
 [← 목차](Home)
+
+## 2026-11
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-11-02 | [@RestController와 REST API는 다른 말이다](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-02-restcontroller-vs-rest-api.md) | `#spring` `#restcontroller` `#redirect` `#mvc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/restcontroller-vs-rest-api) |
 
 ## 2026-10
 

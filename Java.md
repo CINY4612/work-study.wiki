@@ -1,6 +1,12 @@
-# java · 27개
+# java · 28개
 
 [← 목차](Home)
+
+## 2026-11
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-11-02 | [파일 수정시각이 바뀔 때만 설정 다시 읽기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-02-reload-config-on-mtime-change.md) | `#java` `#config` `#lastModifiedTime` `#reload` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reload-config-on-mtime-change) |
 
 ## 2026-10
 
