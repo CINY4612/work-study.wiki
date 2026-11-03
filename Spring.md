@@ -1,4 +1,4 @@
-# spring · 6개
+# spring · 7개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-03 | [INNER JOIN이 설정 행 없는 계정을 지우는 문제](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-03-inner-join-drops-rows-without-child.md) | `#sql` `#inner-join` `#left-join` `#jdbc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/inner-join-drops-rows-without-child) |
 | 2026-11-02 | [@RestController와 REST API는 다른 말이다](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-02-restcontroller-vs-rest-api.md) | `#spring` `#restcontroller` `#redirect` `#mvc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/restcontroller-vs-rest-api) |
 
 ## 2026-10

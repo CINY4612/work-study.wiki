@@ -1,6 +1,12 @@
-# javascript · 3개
+# javascript · 4개
 
 [← 목차](Home)
+
+## 2026-11
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-11-03 | [자바스크립트 이벤트 루프 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-11-03-event-loop-concepts.md) | `#event-loop` `#single-thread` `#async` `#microtask` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/event-loop-single-thread) |
 
 ## 2026-10
 
