@@ -1,4 +1,4 @@
-# spring · 7개
+# spring · 10개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-13 | [WebSocket 클라이언트의 SSLContext는 전용 setter로 지정](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-13-websocket-client-ssl-context-setter.md) | `#websocket` `#ssl` `#tomcat` `#spring` `#sslcontext` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/websocket-client-ssl-context-setter) |
 | 2026-11-03 | [INNER JOIN이 설정 행 없는 계정을 지우는 문제](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-03-inner-join-drops-rows-without-child.md) | `#sql` `#inner-join` `#left-join` `#jdbc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/inner-join-drops-rows-without-child) |
 | 2026-11-02 | [@RestController와 REST API는 다른 말이다](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-11-02-restcontroller-vs-rest-api.md) | `#spring` `#restcontroller` `#redirect` `#mvc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/restcontroller-vs-rest-api) |
 
@@ -13,6 +14,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-10-22 | [@GetMapping params로 쿼리 키 존재만 매칭하기](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-22-params-presence-mapping.md) | `#requestmapping` `#params` `#mockmvc` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/params-presence-mapping) |
+| 2026-10-16 | [응답 부가 데이터는 data 안에 담기](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-16-response-data-envelope.md) | `#jackson` `#JsonAnyGetter` `#response` `#envelope` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/response-data-envelope) |
 | 2026-10-16 | [LEFT JOIN으로 개수가 0인 항목까지 집계하기](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-16-left-join-zero-count-least-loaded.md) | `#sql` `#left-join` `#group-by` `#jdbc` `#load-balancing` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/left-join-zero-count-least-loaded) |
 | 2026-10-08 | [톰캣 스레드를 늘려도 DB 커넥션 풀이 병목이면 소용없다](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-08-thread-pool-vs-connection-pool.md) | `#hikaricp` `#tomcat` `#transactional` `#connection-pool` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/thread-pool-vs-connection-pool) |
 | 2026-10-01 | [예외를 던져도 커밋되게 하는 noRollbackFor](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-10-01-transactional-no-rollback-for.md) | `#transactional` `#rollback` `#noRollbackFor` `#spring-tx` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/transactional-no-rollback) |
