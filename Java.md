@@ -1,4 +1,4 @@
-# java · 29개
+# java · 32개
 
 [← 목차](Home)
 
@@ -6,6 +6,9 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-17 | [DB 방언 SQL 파일 둘의 목록 일치를 테스트로 지키기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-sql-dialect-pipe-concat-parity.md) | `#sql-dialect` `#mybatis` `#mariadb` `#oracle` `#parity-test` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/sql-dialect-pipe-concat-parity) |
+| 2026-11-17 | [공유 저장소에 둔 기동 시 정리 코드의 범위](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-shared-store-startup-cleanup-scope.md) | `#redis` `#startup` `#shared-state` `#namespace` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/shared-store-startup-cleanup-scope) |
+| 2026-11-17 | [Primary-Replica 복제와 장애 전환 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-replication-lag-and-failover-basics.md) | `#replication` `#failover` `#split-brain` `#read-your-writes` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/replication-lag-and-failover-basics) |
 | 2026-11-02 | [파일 수정시각이 바뀔 때만 설정 다시 읽기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-02-reload-config-on-mtime-change.md) | `#java` `#config` `#lastModifiedTime` `#reload` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reload-config-on-mtime-change) |
 
 ## 2026-10
