@@ -1,4 +1,4 @@
-# java · 32개
+# java · 33개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-18 | [우선순위로 작업을 고르고 한 명만 잡게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-18-priority-task-claim.md) | `#concurrency` `#priority` `#claim` `#synchronized` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/priority-task-claim) |
 | 2026-11-17 | [DB 방언 SQL 파일 둘의 목록 일치를 테스트로 지키기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-sql-dialect-pipe-concat-parity.md) | `#sql-dialect` `#mybatis` `#mariadb` `#oracle` `#parity-test` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/sql-dialect-pipe-concat-parity) |
 | 2026-11-17 | [공유 저장소에 둔 기동 시 정리 코드의 범위](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-shared-store-startup-cleanup-scope.md) | `#redis` `#startup` `#shared-state` `#namespace` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/shared-store-startup-cleanup-scope) |
 | 2026-11-17 | [Primary-Replica 복제와 장애 전환 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-replication-lag-and-failover-basics.md) | `#replication` `#failover` `#split-brain` `#read-your-writes` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/replication-lag-and-failover-basics) |
