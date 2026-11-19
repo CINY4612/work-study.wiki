@@ -1,4 +1,4 @@
-# java · 33개
+# java · 35개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-19 | [저장 데이터 버전으로 구버전 세이브 이어받기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-save-version-migration.md) | `#migration` `#versioning` `#backward-compatibility` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/save-version-migration) |
+| 2026-11-19 | [기본 설정은 물려받고 개별 값은 따로 두기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-inherit-base-spec-not-per-item-values.md) | `#design` `#fallback` `#configuration` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/inherit-base-spec-not-per-item-values) |
 | 2026-11-18 | [우선순위로 작업을 고르고 한 명만 잡게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-18-priority-task-claim.md) | `#concurrency` `#priority` `#claim` `#synchronized` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/priority-task-claim) |
 | 2026-11-17 | [DB 방언 SQL 파일 둘의 목록 일치를 테스트로 지키기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-sql-dialect-pipe-concat-parity.md) | `#sql-dialect` `#mybatis` `#mariadb` `#oracle` `#parity-test` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/sql-dialect-pipe-concat-parity) |
 | 2026-11-17 | [공유 저장소에 둔 기동 시 정리 코드의 범위](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-17-shared-store-startup-cleanup-scope.md) | `#redis` `#startup` `#shared-state` `#namespace` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/shared-store-startup-cleanup-scope) |
