@@ -1,4 +1,4 @@
-# java · 37개
+# java · 38개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-24 | [펜싱 토큰으로 옛 리더의 쓰기 막기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-24-fencing-token-stale-leader.md) | `#split-brain` `#fencing-token` `#leader-election` `#concurrency` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/fencing-token-stale-leader) |
 | 2026-11-19 | [가중치 랜덤 선택과 시드 고정 테스트](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-weighted-random-with-seeded-random.md) | `#random` `#weighted-choice` `#testing` `#simulation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/weighted-random-with-seeded-random) |
 | 2026-11-19 | [저장 데이터 버전으로 구버전 세이브 이어받기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-save-version-migration.md) | `#migration` `#versioning` `#backward-compatibility` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/save-version-migration) |
 | 2026-11-19 | [테스트가 실제 저장 파일을 덮어쓰지 않게 하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-inject-save-path-for-tests.md) | `#testing` `#tempdir` `#side-effect` `#dependency-injection` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/inject-save-path-for-tests) |
