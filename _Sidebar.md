@@ -1,6 +1,6 @@
 **[노트 목차](Home)**
 
-- [java](Java) (38)
+- [java](Java) (41)
 - [javascript](JavaScript) (4)
 - [node-express](Node‐Express) (29)
 - [spring](Spring) (11)
