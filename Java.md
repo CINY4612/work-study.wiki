@@ -1,4 +1,4 @@
-# java · 41개
+# java · 42개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-26 | [docker ps 출력으로 컨테이너 생존 판정](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-26-docker-ps-status-parse.md) | `#docker` `#health-check` `#parsing` `#string` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/docker-ps-status-parse) |
 | 2026-11-25 | [인스턴스 ID가 겹치면 응답이 섞인다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-25-reply-routing-by-instance-id.md) | `#messaging` `#instance-id` `#reply-routing` `#config` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reply-routing-by-instance-id) |
 | 2026-11-25 | [카테고리별 서버 배정표와 미배정 시 전체 분배](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-25-assignment-table-fallback-to-all.md) | `#routing` `#assignment-table` `#fallback` `#single-point-of-failure` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/assignment-table-fallback-to-all) |
 | 2026-11-25 | [Active-Standby 이중화와 임대 방식 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-25-active-standby-lease-concept.md) | `#active-standby` `#lease` `#failover` `#high-availability` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/active-standby-lease-concept) |
