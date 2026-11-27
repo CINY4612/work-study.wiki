@@ -1,12 +1,12 @@
 # 노트 목차
 
-[work-study](https://github.com/CINY4612/work-study) 에 정리한 노트 **89개**. 분류를 누르면 해당 분류의 전체 목록이 열립니다.
+[work-study](https://github.com/CINY4612/work-study) 에 정리한 노트 **90개**. 분류를 누르면 해당 분류의 전체 목록이 열립니다.
 
 ## 분류
 
 | 분류 | 노트 수 | 가장 최근 노트 |
 |:---|:---:|:---|
-| **[java](Java)** | 43 | 2026-11-26 · 노드별 저장소에 나뉜 상태는 모든 노드를 조회 |
+| **[java](Java)** | 44 | 2026-11-27 · 크기가 있는 이동체의 도달 가능 검사 |
 | **[javascript](JavaScript)** | 4 | 2026-11-03 · 자바스크립트 이벤트 루프 개념 정리 |
 | **[node-express](Node‐Express)** | 29 | 2026-11-20 · git add -p로 한 파일의 변경을 나눠 커밋 |
 | **[spring](Spring)** | 11 | 2026-11-24 · application이 아닌 이름의 설정 파일 읽기 |
@@ -16,6 +16,7 @@
 
 | 날짜 | 분류 | 노트 | 예제 |
 |:---:|:---:|:---|:---:|
+| 2026-11-27 | [java](Java) | [크기가 있는 이동체의 도달 가능 검사](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-27-clearance-reachability-grid.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/clearance-reachability-grid) |
 | 2026-11-26 | [java](Java) | [노드별 저장소에 나뉜 상태는 모든 노드를 조회](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-26-query-all-node-stores-for-owner.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/query-all-node-stores-for-owner) |
 | 2026-11-26 | [java](Java) | [docker ps 출력으로 컨테이너 생존 판정](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-26-docker-ps-status-parse.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/docker-ps-status-parse) |
 | 2026-11-25 | [java](Java) | [인스턴스 ID가 겹치면 응답이 섞인다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-25-reply-routing-by-instance-id.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reply-routing-by-instance-id) |
@@ -25,6 +26,5 @@
 | 2026-11-24 | [java](Java) | [펜싱 토큰으로 옛 리더의 쓰기 막기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-24-fencing-token-stale-leader.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/fencing-token-stale-leader) |
 | 2026-11-20 | [node-express](Node‐Express) | [git add -p로 한 파일의 변경을 나눠 커밋](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-11-20-git-add-patch-split-commit.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/git-add-patch-split-commit) |
 | 2026-11-19 | [java](Java) | [가중치 랜덤 선택과 시드 고정 테스트](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-weighted-random-with-seeded-random.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/weighted-random-with-seeded-random) |
-| 2026-11-19 | [java](Java) | [저장 데이터 버전으로 구버전 세이브 이어받기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-19-save-version-migration.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/save-version-migration) |
 
 전체 목록은 위 분류 표나 오른쪽 사이드바에서 볼 수 있습니다.

@@ -1,4 +1,4 @@
-# java · 43개
+# java · 44개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-27 | [크기가 있는 이동체의 도달 가능 검사](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-27-clearance-reachability-grid.md) | `#bfs` `#grid` `#collision` `#reachability` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/clearance-reachability-grid) |
 | 2026-11-26 | [노드별 저장소에 나뉜 상태는 모든 노드를 조회](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-26-query-all-node-stores-for-owner.md) | `#active-standby` `#distributed-state` `#lookup` `#fail-safe` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/query-all-node-stores-for-owner) |
 | 2026-11-26 | [docker ps 출력으로 컨테이너 생존 판정](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-26-docker-ps-status-parse.md) | `#docker` `#health-check` `#parsing` `#string` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/docker-ps-status-parse) |
 | 2026-11-25 | [인스턴스 ID가 겹치면 응답이 섞인다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-11-25-reply-routing-by-instance-id.md) | `#messaging` `#instance-id` `#reply-routing` `#config` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reply-routing-by-instance-id) |
