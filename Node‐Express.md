@@ -1,4 +1,4 @@
-# node-express · 30개
+# node-express · 31개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-11-30 | [네트워크 저장소 무응답과 Node 이벤트 루프 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-11-30-hung-network-storage-blocks-node.md) | `#nfs` `#event-loop` `#fs` `#timeout` `#hard-mount` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/hung-network-storage-blocks-node) |
 | 2026-11-30 | [host 네트워크에서 인스턴스별 포트 범위 겹침](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-11-30-host-network-port-range-overlap.md) | `#docker` `#port` `#network-mode-host` `#eaddrinuse` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/host-network-port-range-overlap) |
 | 2026-11-20 | [git add -p로 한 파일의 변경을 나눠 커밋](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-11-20-git-add-patch-split-commit.md) | `#git` `#add-patch` `#hunk` `#commit` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/git-add-patch-split-commit) |
 | 2026-11-18 | [내용이 같으면 생성 파일을 다시 쓰지 않기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-11-18-write-file-only-if-changed.md) | `#fs` `#build` `#mtime` `#idempotent` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/write-file-only-if-changed) |
