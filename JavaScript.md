@@ -1,6 +1,12 @@
-# javascript · 4개
+# javascript · 5개
 
 [← 목차](Home)
+
+## 2026-12
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-12-02 | [&&와 ||가 섞인 검색식의 계산 순서](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-02-search-and-or-precedence.md) | `#search` `#parsing` `#precedence` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/search-and-or-precedence) |
 
 ## 2026-11
 
