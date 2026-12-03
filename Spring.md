@@ -1,4 +1,4 @@
-# spring · 12개
+# spring · 13개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-03 | [Spring 6의 trailing slash 불일치와 No static resource](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-12-03-trailing-slash-no-static-resource.md) | `#spring-mvc` `#trailing-slash` `#NoResourceFoundException` `#exception-handler` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/trailing-slash-no-static-resource) |
 | 2026-12-02 | [테넌트 스키마 전체에 컬럼을 멱등하게 추가](https://github.com/CINY4612/work-study/blob/main/studyNote/spring/2026-12-02-add-column-to-all-tenant-schemas.md) | `#migration` `#schema` `#jdbc` `#information-schema` `#idempotent` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/spring-boot/add-column-to-all-tenant-schemas) |
 
 ## 2026-11
