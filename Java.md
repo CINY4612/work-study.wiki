@@ -1,4 +1,4 @@
-# java · 51개
+# java · 53개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-03 | [로컬에 먼저 쓰고 끝나면 공유 저장소로 옮기기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-03-spool-then-move-to-shared.md) | `#file` `#nio` `#shared-storage` `#fault-tolerance` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/spool-then-move-to-shared) |
+| 2026-12-03 | [주소로 넘기는 값은 AES-GCM과 만료로 보호](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-03-aes-gcm-query-with-expiry.md) | `#aes-gcm` `#encryption` `#query-string` `#security` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/aes-gcm-query-with-expiry) |
 | 2026-12-02 | [키별 직렬 비동기 처리 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-02-key-serial-async-chain.md) | `#CompletableFuture` `#concurrency` `#ordering` `#executor` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/key-serial-async-chain) |
 | 2026-12-02 | [마지막 세션이 닫힐 때만 배정 삭제](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-02-delete-when-last-session-closes.md) | `#session` `#websocket` `#ownership` `#multi-tab` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/delete-when-last-session-closes) |
 | 2026-12-02 | [대소문자만 다른 컬럼 키를 한 번에 흡수](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-02-case-insensitive-row-map.md) | `#jdbc` `#map` `#oracle` `#mariadb` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/case-insensitive-row-map) |
