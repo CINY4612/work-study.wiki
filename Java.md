@@ -1,4 +1,4 @@
-# java · 53개
+# java · 55개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-09 | [거절 코드로 다른 서버 넘김 여부 정하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-09-reject-code-decides-failover.md) | `#failover` `#status-code` `#sip` `#error-handling` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reject-code-decides-failover) |
+| 2026-12-09 | [입장 이벤트만 보면 먼저 있던 참가자를 놓친다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-09-existing-and-new-participant-events.md) | `#event` `#room` `#race` `#media` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/existing-and-new-participant-events) |
 | 2026-12-03 | [로컬에 먼저 쓰고 끝나면 공유 저장소로 옮기기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-03-spool-then-move-to-shared.md) | `#file` `#nio` `#shared-storage` `#fault-tolerance` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/spool-then-move-to-shared) |
 | 2026-12-03 | [주소로 넘기는 값은 AES-GCM과 만료로 보호](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-03-aes-gcm-query-with-expiry.md) | `#aes-gcm` `#encryption` `#query-string` `#security` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/aes-gcm-query-with-expiry) |
 | 2026-12-02 | [키별 직렬 비동기 처리 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-02-key-serial-async-chain.md) | `#CompletableFuture` `#concurrency` `#ordering` `#executor` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/key-serial-async-chain) |

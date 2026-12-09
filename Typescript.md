@@ -1,6 +1,12 @@
-# typescript · 2개
+# typescript · 3개
 
 [← 목차](Home)
+
+## 2026-12
+
+| 날짜 | 노트 | 태그 | 예제 |
+|:---:|:---|:---|:---:|
+| 2026-12-09 | [await 전에 등록해야 하는 매핑과 이벤트 경쟁](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-09-register-before-await.md) | `#async` `#await` `#race-condition` `#event` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/register-before-await) |
 
 ## 2026-10
 
