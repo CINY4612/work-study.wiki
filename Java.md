@@ -1,4 +1,4 @@
-# java · 55개
+# java · 57개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-10 | [synchronized 메서드 안의 느린 원격 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-10-synchronized-slow-remote-call.md) | `#synchronized` `#monitor-lock` `#concurrency` `#blocking` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/synchronized-slow-remote-call) |
+| 2026-12-10 | [서버별 상태는 가장 최근 변경값으로 합치기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-10-merge-status-by-latest-change.md) | `#merge` `#last-write-wins` `#timestamp` `#redundancy` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/merge-status-by-latest-change) |
 | 2026-12-09 | [거절 코드로 다른 서버 넘김 여부 정하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-09-reject-code-decides-failover.md) | `#failover` `#status-code` `#sip` `#error-handling` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reject-code-decides-failover) |
 | 2026-12-09 | [입장 이벤트만 보면 먼저 있던 참가자를 놓친다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-09-existing-and-new-participant-events.md) | `#event` `#room` `#race` `#media` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/existing-and-new-participant-events) |
 | 2026-12-03 | [로컬에 먼저 쓰고 끝나면 공유 저장소로 옮기기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-03-spool-then-move-to-shared.md) | `#file` `#nio` `#shared-storage` `#fault-tolerance` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/spool-then-move-to-shared) |
