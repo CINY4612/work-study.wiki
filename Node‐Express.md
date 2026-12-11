@@ -1,4 +1,4 @@
-# node-express · 34개
+# node-express · 35개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-11 | [curl은 되는데 iframe에서만 빈 화면인 이유](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-11-frame-ancestors-browser-only.md) | `#iframe` `#csp` `#x-frame-options` `#curl` `#browser-security` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/frame-ancestors-browser-only) |
 | 2026-12-01 | [503 응답을 받으면 상대 서버로 넘기고 잠시 제외하기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-01-passive-failover-on-503.md) | `#failover` `#load-balancing` `#health-check` `#nginx` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/passive-failover-on-503) |
 | 2026-12-01 | [export하지 않은 셸 변수는 자식 프로세스에 안 넘어간다](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-01-env-export-to-child-process.md) | `#environment` `#child_process` `#docker` `#shell` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/env-export-to-child-process) |
 | 2026-12-01 | [쿠키는 포트를 구분하지 않는다](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-01-cookie-ignores-port.md) | `#cookie` `#http` `#session` `#port` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/cookie-ignores-port) |
