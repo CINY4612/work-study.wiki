@@ -1,4 +1,4 @@
-# javascript · 8개
+# javascript · 10개
 
 [← 목차](Home)
 
@@ -6,6 +6,8 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-14 | [검색창을 다시 그리면 한글이 분리되는 이유](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-korean-ime-search-rerender.md) | `#ime` `#dom` `#input` `#rendering` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/ime-search-rerender) |
+| 2026-12-14 | [브라우저 녹화·재생 테스트 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-browser-record-replay-concept.md) | `#e2e` `#record-replay` `#shadow-dom` `#test-automation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/browser-step-recorder) |
 | 2026-12-09 | [WebRTC ICE 상태로 연결 실패 원인 좁히기](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-09-webrtc-ice-state-diagnosis.md) | `#webrtc` `#ice` `#turn` `#stun` `#debugging` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/webrtc-ice-state-diagnosis) |
 | 2026-12-09 | [여럿 중 한 명만 나가도 방을 한 번만 종료하기](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-09-end-room-once-on-any-leave.md) | `#idempotent` `#finally` `#cleanup` `#event-handling` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/end-room-once-on-any-leave) |
 | 2026-12-09 | [예외가 나면 콜백이 끝내 불리지 않는다](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-09-callback-never-called-on-throw.md) | `#callback` `#promise` `#error-handling` `#hang` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/callback-never-called-on-throw) |
