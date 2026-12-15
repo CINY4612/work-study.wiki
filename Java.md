@@ -1,4 +1,4 @@
-# java · 57개
+# java · 60개
 
 [← 목차](Home)
 
@@ -6,6 +6,9 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-15 | [설정값 테스트와 설정 구조 테스트 분리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-config-fixture-vs-invariant-test.md) | `#test` `#configuration` `#junit` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/config-fixture-vs-invariant-test) |
+| 2026-12-15 | [supplyAsync 기본 풀과 블로킹 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-completablefuture-common-pool-blocking.md) | `#completablefuture` `#forkjoinpool` `#thread-pool` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/completablefuture-common-pool-blocking) |
+| 2026-12-15 | [다중화 서버의 전체 동시 한도 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-cluster-wide-concurrency-limit.md) | `#active-active` `#concurrency` `#quota` `#race-condition` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/cluster-wide-concurrency-limit) |
 | 2026-12-10 | [synchronized 메서드 안의 느린 원격 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-10-synchronized-slow-remote-call.md) | `#synchronized` `#monitor-lock` `#concurrency` `#blocking` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/synchronized-slow-remote-call) |
 | 2026-12-10 | [서버별 상태는 가장 최근 변경값으로 합치기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-10-merge-status-by-latest-change.md) | `#merge` `#last-write-wins` `#timestamp` `#redundancy` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/merge-status-by-latest-change) |
 | 2026-12-09 | [거절 코드로 다른 서버 넘김 여부 정하기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-09-reject-code-decides-failover.md) | `#failover` `#status-code` `#sip` `#error-handling` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/reject-code-decides-failover) |
