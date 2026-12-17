@@ -1,14 +1,14 @@
 # 노트 목차
 
-[work-study](https://github.com/CINY4612/work-study) 에 정리한 노트 **124개**. 분류를 누르면 해당 분류의 전체 목록이 열립니다.
+[work-study](https://github.com/CINY4612/work-study) 에 정리한 노트 **126개**. 분류를 누르면 해당 분류의 전체 목록이 열립니다.
 
 ## 분류
 
 | 분류 | 노트 수 | 가장 최근 노트 |
 |:---|:---:|:---|
-| **[java](Java)** | 60 | 2026-12-15 · 설정값 테스트와 설정 구조 테스트 분리 |
+| **[java](Java)** | 61 | 2026-12-15 · 로컬 정리만 하면 원격에 세션이 남는다 |
 | **[javascript](JavaScript)** | 10 | 2026-12-14 · 검색창을 다시 그리면 한글이 분리되는 이유 |
-| **[node-express](Node‐Express)** | 37 | 2026-12-14 · .gitignore의 results/가 하위 폴더도 막는 이유 |
+| **[node-express](Node‐Express)** | 38 | 2026-12-15 · 프록시 업스트림 장애 시 안내 페이지 개념 정리 |
 | **[spring](Spring)** | 13 | 2026-12-03 · Spring 6의 trailing slash 불일치와 No static resource |
 | **[typescript](Typescript)** | 4 | 2026-12-14 · 기준값이 정상값과 같으면 테스트가 흔들린다 |
 
@@ -16,6 +16,8 @@
 
 | 날짜 | 분류 | 노트 | 예제 |
 |:---:|:---:|:---|:---:|
+| 2026-12-15 | [node-express](Node‐Express) | [프록시 업스트림 장애 시 안내 페이지 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-15-proxy-upstream-down-fallback-page.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/proxy-upstream-down-fallback-page) |
+| 2026-12-15 | [java](Java) | [로컬 정리만 하면 원격에 세션이 남는다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-remote-terminate-before-local-delete.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/remote-terminate-before-local-delete) |
 | 2026-12-15 | [java](Java) | [설정값 테스트와 설정 구조 테스트 분리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-config-fixture-vs-invariant-test.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/config-fixture-vs-invariant-test) |
 | 2026-12-15 | [java](Java) | [supplyAsync 기본 풀과 블로킹 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-completablefuture-common-pool-blocking.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/completablefuture-common-pool-blocking) |
 | 2026-12-15 | [java](Java) | [다중화 서버의 전체 동시 한도 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-cluster-wide-concurrency-limit.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/cluster-wide-concurrency-limit) |
@@ -24,7 +26,5 @@
 | 2026-12-14 | [node-express](Node‐Express) | [process.env를 바꾸지 않고 .env 병합하기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-14-env-merge-without-mutation.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/env-merge-without-mutation) |
 | 2026-12-14 | [javascript](JavaScript) | [검색창을 다시 그리면 한글이 분리되는 이유](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-korean-ime-search-rerender.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/ime-search-rerender) |
 | 2026-12-14 | [javascript](JavaScript) | [브라우저 녹화·재생 테스트 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-browser-record-replay-concept.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/browser-step-recorder) |
-| 2026-12-11 | [node-express](Node‐Express) | [curl은 되는데 iframe에서만 빈 화면인 이유](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-11-frame-ancestors-browser-only.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/frame-ancestors-browser-only) |
-| 2026-12-10 | [java](Java) | [synchronized 메서드 안의 느린 원격 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-10-synchronized-slow-remote-call.md) | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/synchronized-slow-remote-call) |
 
 전체 목록은 위 분류 표나 오른쪽 사이드바에서 볼 수 있습니다.

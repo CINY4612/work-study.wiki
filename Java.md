@@ -1,4 +1,4 @@
-# java · 60개
+# java · 61개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-15 | [로컬 정리만 하면 원격에 세션이 남는다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-remote-terminate-before-local-delete.md) | `#resource-leak` `#cleanup` `#remote-session` `#best-effort` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/remote-terminate-before-local-delete) |
 | 2026-12-15 | [설정값 테스트와 설정 구조 테스트 분리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-config-fixture-vs-invariant-test.md) | `#test` `#configuration` `#junit` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/config-fixture-vs-invariant-test) |
 | 2026-12-15 | [supplyAsync 기본 풀과 블로킹 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-completablefuture-common-pool-blocking.md) | `#completablefuture` `#forkjoinpool` `#thread-pool` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/completablefuture-common-pool-blocking) |
 | 2026-12-15 | [다중화 서버의 전체 동시 한도 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-cluster-wide-concurrency-limit.md) | `#active-active` `#concurrency` `#quota` `#race-condition` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/cluster-wide-concurrency-limit) |
