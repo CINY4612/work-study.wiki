@@ -1,4 +1,4 @@
-# java · 62개
+# java · 64개
 
 [← 목차](Home)
 
@@ -7,6 +7,8 @@
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
 | 2026-12-18 | [타임스탬프로 계산하는 횟수 충전 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-18-timestamp-based-recharge.md) | `#time` `#duration` `#state` `#testing` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/timestamp-based-recharge) |
+| 2026-12-18 | [소스는 멀쩡한데 캐시 때문에 나는 오류](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-18-stale-build-cache-invalidation.md) | `#cache` `#invalidation` `#build` `#troubleshooting` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/stale-build-cache-invalidation) |
+| 2026-12-18 | [객체 풀링과 동시 개수 상한 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-18-bounded-object-pool.md) | `#object-pool` `#gc` `#resource-limit` `#game-loop` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/bounded-object-pool) |
 | 2026-12-15 | [로컬 정리만 하면 원격에 세션이 남는다](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-remote-terminate-before-local-delete.md) | `#resource-leak` `#cleanup` `#remote-session` `#best-effort` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/remote-terminate-before-local-delete) |
 | 2026-12-15 | [설정값 테스트와 설정 구조 테스트 분리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-config-fixture-vs-invariant-test.md) | `#test` `#configuration` `#junit` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/config-fixture-vs-invariant-test) |
 | 2026-12-15 | [supplyAsync 기본 풀과 블로킹 호출](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-15-completablefuture-common-pool-blocking.md) | `#completablefuture` `#forkjoinpool` `#thread-pool` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/completablefuture-common-pool-blocking) |
