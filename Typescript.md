@@ -1,4 +1,4 @@
-# typescript · 4개
+# typescript · 5개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-18 | [먼저 도착한 메시지도 놓치지 않는 대기](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-18-wait-websocket-message.md) | `#websocket` `#e2e` `#race-condition` `#promise` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/wait-websocket-message) |
 | 2026-12-14 | [기준값이 정상값과 같으면 테스트가 흔들린다](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-14-flaky-threshold-margin.md) | `#flaky-test` `#threshold` `#performance` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/flaky-threshold-margin) |
 | 2026-12-09 | [await 전에 등록해야 하는 매핑과 이벤트 경쟁](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-09-register-before-await.md) | `#async` `#await` `#race-condition` `#event` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/register-before-await) |
 

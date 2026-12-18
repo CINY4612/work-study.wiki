@@ -1,4 +1,4 @@
-# javascript · 10개
+# javascript · 11개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-18 | [크기 0×0인 래퍼는 클릭되지 않는다](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-18-zero-size-wrapper-click.md) | `#e2e` `#dom` `#selector` `#css` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/zero-size-wrapper-click) |
 | 2026-12-14 | [검색창을 다시 그리면 한글이 분리되는 이유](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-korean-ime-search-rerender.md) | `#ime` `#dom` `#input` `#rendering` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/ime-search-rerender) |
 | 2026-12-14 | [브라우저 녹화·재생 테스트 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-14-browser-record-replay-concept.md) | `#e2e` `#record-replay` `#shadow-dom` `#test-automation` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/browser-step-recorder) |
 | 2026-12-09 | [WebRTC ICE 상태로 연결 실패 원인 좁히기](https://github.com/CINY4612/work-study/blob/main/studyNote/javascript/2026-12-09-webrtc-ice-state-diagnosis.md) | `#webrtc` `#ice` `#turn` `#stun` `#debugging` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/webrtc-ice-state-diagnosis) |
