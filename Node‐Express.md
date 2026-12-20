@@ -1,4 +1,4 @@
-# node-express · 41개
+# node-express · 42개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-19 | [git commit에 경로를 줘 내 파일만 커밋](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-19-git-commit-pathspec-only.md) | `#git` `#commit` `#staging` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/git-commit-pathspec-only) |
 | 2026-12-18 | [git worktree로 커밋된 상태만 검사하기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-18-git-worktree-verify-committed.md) | `#git` `#worktree` `#commit` `#verification` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/git-worktree-verify-committed) |
 | 2026-12-17 | [pid 파일로 내 프로세스만 정상 종료하기](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-17-pid-file-graceful-stop.md) | `#process` `#pid` `#signal` `#sigterm` `#shell` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/pid-file-graceful-stop) |
 | 2026-12-17 | [nginx 한 파일로 포트별 설정 분기 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/node-express/2026-12-17-nginx-map-by-listen-port.md) | `#nginx` `#map` `#proxy` `#config` `#routing` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/nginx-map-by-listen-port) |

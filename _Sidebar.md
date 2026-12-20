@@ -2,6 +2,6 @@
 
 - [java](Java) (64)
 - [javascript](JavaScript) (11)
-- [node-express](Node‐Express) (41)
+- [node-express](Node‐Express) (42)
 - [spring](Spring) (13)
-- [typescript](Typescript) (6)
+- [typescript](Typescript) (7)
