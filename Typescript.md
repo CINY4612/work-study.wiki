@@ -1,4 +1,4 @@
-# typescript · 7개
+# typescript · 8개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-22 | [효과를 기본값에서 다시 계산하기](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-22-derive-stats-from-base.md) | `#derived-state` `#immutability` `#design` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/derive-stats-from-base) |
 | 2026-12-19 | [겹치는 화면 흔들림에 전체 상한 두기](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-19-clamp-stacked-effect-strength.md) | `#game-loop` `#clamp` `#ui-effect` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/clamp-stacked-effect-strength) |
 | 2026-12-18 | [먼저 도착한 메시지도 놓치지 않는 대기](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-18-wait-websocket-message.md) | `#websocket` `#e2e` `#race-condition` `#promise` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/wait-websocket-message) |
 | 2026-12-18 | [짧게 누르기와 길게 누르기 판정 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/typescript/2026-12-18-tap-and-long-press-concept.md) | `#pointer-events` `#long-press` `#state-machine` `#input` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/node-express/tap-and-long-press) |
