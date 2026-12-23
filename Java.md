@@ -1,4 +1,4 @@
-# java · 66개
+# java · 67개
 
 [← 목차](Home)
 
@@ -6,6 +6,7 @@
 
 | 날짜 | 노트 | 태그 | 예제 |
 |:---:|:---|:---|:---:|
+| 2026-12-23 | [HTTP 200 응답 속의 실패 코드 확인](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-23-check-result-code-in-body.md) | `#http` `#error-handling` `#failover` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/check-result-code-in-body) |
 | 2026-12-22 | [2단계 가중치 랜덤 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-22-two-stage-weighted-pick.md) | `#random` `#weighted-sampling` `#design` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/two-stage-weighted-pick) |
 | 2026-12-22 | [일시정지를 뺀 경과 시간 재기](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-22-pausable-elapsed-time.md) | `#time` `#nanotime` `#testing` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/pausable-elapsed-time) |
 | 2026-12-18 | [타임스탬프로 계산하는 횟수 충전 개념 정리](https://github.com/CINY4612/work-study/blob/main/studyNote/java/2026-12-18-timestamp-based-recharge.md) | `#time` `#duration` `#state` `#testing` | [예제 보기](https://github.com/CINY4612/work-study/tree/main/example/java/timestamp-based-recharge) |
